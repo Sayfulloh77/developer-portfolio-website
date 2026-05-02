@@ -11,11 +11,16 @@
     <div class="container header-inner">
       <a class="logo" href="#home">Sayfulloh</a>
       <nav class="main-nav">
-        <a href="#home">Home</a>
-        <a href="#about">About Me</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#about" data-i18n="navAbout">About Me</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
+      <div class="language-switcher">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="uz">UZ</button>
+        <button type="button" class="lang-btn" data-lang="ru">RU</button>
+      </div>
     </div>
   </header>
 
@@ -23,25 +28,25 @@
     <section class="hero section" id="home">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Frontend Developer & Learner</p>
-          <h1>Hi, I’m <span>Sayfulloh</span></h1>
-          <p>
+          <p class="eyebrow" data-i18n="eyebrow">Frontend Developer & Learner</p>
+          <h1 data-i18n="heroHeading">Hi, I’m <span>Sayfulloh</span></h1>
+          <p data-i18n="heroDescription">
             I build smooth, polished web experiences with TypeScript, React, Sass, and modern frontend tools.
             I do not just follow instructions — I ask how to do it and why to do it.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Explore Projects</a>
-            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            <a class="btn btn-primary" href="#projects" data-i18n="heroProjects">Explore Projects</a>
+            <a class="btn btn-secondary" href="#contact" data-i18n="heroContact">Contact Me</a>
           </div>
         </div>
         <div class="hero-card">
           <div class="hero-card-inner">
-            <p class="hero-card-title">Portfolio Highlights</p>
+            <p class="hero-card-title" data-i18n="heroCardTitle">Portfolio Highlights</p>
             <ul>
-              <li>TypeScript + React</li>
-              <li>Sass & Responsive Design</li>
-              <li>Self-study with senior guidance</li>
-              <li>Strong project mindset</li>
+              <li data-i18n="heroHighlight1">TypeScript + React</li>
+              <li data-i18n="heroHighlight2">Sass & Responsive Design</li>
+              <li data-i18n="heroHighlight3">Self-study with senior guidance</li>
+              <li data-i18n="heroHighlight4">Strong project mindset</li>
             </ul>
           </div>
         </div>
@@ -51,40 +56,40 @@
     <section class="about section" id="about">
       <div class="container">
         <div class="section-header">
-          <span>About Me</span>
-          <h2>Developer story and skills</h2>
+          <span data-i18n="aboutLabel">About Me</span>
+          <h2 data-i18n="aboutHeading">Developer story and skills</h2>
         </div>
         <div class="about-grid">
           <div class="about-sidebar">
             <div class="skills-card">
-              <h3>Core Skills</h3>
+              <h3 data-i18n="coreSkills">Core Skills</h3>
               <div class="skills-list">
-                <span>TypeScript</span>
-                <span>React</span>
-                <span>Sass</span>
-                <span>HTML & CSS</span>
-                <span>JavaScript</span>
-                <span>Responsive Layout</span>
-                <span>Design Thinking</span>
+                <span data-i18n="skill1">TypeScript</span>
+                <span data-i18n="skill2">React</span>
+                <span data-i18n="skill3">Sass</span>
+                <span data-i18n="skill4">HTML & CSS</span>
+                <span data-i18n="skill5">JavaScript</span>
+                <span data-i18n="skill6">Responsive Layout</span>
+                <span data-i18n="skill7">Design Thinking</span>
               </div>
             </div>
             <div class="profile-photo-card">
               <img src="images/photo_2026-05-02_14-27-24.jpg" alt="Sayfulloh" class="profile-photo" />
-              <p>
+              <p data-i18n="profileNote">
                 Self-taught developer with guidance from my brother and senior web developers.
                 I keep learning, building, and delivering polished projects.
               </p>
             </div>
           </div>
           <div class="about-copy">
-            <p>
+            <p data-i18n="aboutPara1">
               I started my journey in 2023–2024 with PDP training, then continued learning by myself with my brother and a senior web developer mentor.
               They gave me the roadmap, and I applied it by building real projects and practicing every day.
             </p>
-            <p>
+            <p data-i18n="aboutPara2">
               Today I know TypeScript, React, Sass, HTML, CSS, and JavaScript. I am learning all the tools needed to build modern frontend apps, and I focus on why a solution works, not just how to write it.
             </p>
-            <p>
+            <p data-i18n="aboutPara3">
               I have completed many projects, improved my design sense, and learned to build reliable, responsive websites with a strong mindset. I do a lot of work, I keep growing, and I build every project with care.
             </p>
           </div>
@@ -95,43 +100,44 @@
     <section class="projects section" id="projects">
       <div class="container">
         <div class="section-header">
-          <span>My Work</span>
-          <h2>Live websites I built</h2>
+          <span data-i18n="workLabel">My Work</span>
+          <h2 data-i18n="workHeading">Live websites I built</h2>
         </div>
         <div class="project-grid">
           <article class="project-card">
             <div class="project-thumb project-thumb-5"><span>FamTree</span></div>
             <h3>FamTree</h3>
-            <p>A big family-tree project where users can build and explore their own family structure directly from the frontend website.</p>
-            <a href="https://www.famtree.uz/" target="_blank" rel="noreferrer">Go to my website</a>
+            <p data-i18n="projectFamTreeDesc">A big family-tree project where users can build and explore their own family structure directly from the frontend website.</p>
+            <a href="https://www.famtree.uz/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Go to my website</a>
           </article>
 
           <article class="project-card">
             <div class="project-thumb project-thumb-3"><span>Electrical Services</span></div>
             <h3>Electrical Services</h3>
-            <p>Fully built landing page for electrical services with clear access to electricians, wiring help, and service details.</p>
-            <a href="https://electrical-services-landing-page.vercel.app/" target="_blank" rel="noreferrer">Go to my website</a>
+            <p data-i18n="projectElectricalDesc">Fully built landing page for electrical services with clear access to electricians, wiring help, and service details.</p>
+            <a href="https://electrical-services-landing-page.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Go to my website</a>
           </article>
 
           <article class="project-card">
             <div class="project-thumb project-thumb-1"><span>Chore Chain</span></div>
             <h3>Chore Chain</h3>
-            <p>My first website project, created while learning promises and key async concepts.</p>
-            <a href="https://chore-chain-js-focuses-on-the-promi.vercel.app/" target="_blank" rel="noreferrer">Go to my website</a>
+            <p data-i18n="projectChoreDesc">My first website project, created while learning promises and key async concepts.</p>
+            <a href="https://chore-chain-js-focuses-on-the-promi.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Go to my website</a>
           </article>
 
           <article class="project-card">
             <div class="project-thumb project-thumb-2"><span>Aero Flux</span></div>
             <h3>Aero Flux</h3>
-            <p>Built with a ready API to learn how data fetching works and how to connect frontend components to external services.</p>
-            <a href="https://aero-flux-l941x6gpw-sayfulloh77s-projects.vercel.app/" target="_blank" rel="noreferrer">Go to my website</a>
+            <p data-i18n="projectAeroDesc">Built with a ready API to learn how data fetching works and how to connect frontend components to external services.</p>
+            <a href="https://aero-flux-l941x6gpw-sayfulloh77s-projects.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Go to my website</a>
+            <p class="project-note" data-i18n="helpAero">If Aero Flux shows an error on your phone, please try again later or contact me for the latest mobile link.</p>
           </article>
 
           <article class="project-card">
             <div class="project-thumb project-thumb-4"><span>Olcha Mini Site</span></div>
             <h3>Olcha Mini Website</h3>
-            <p>An online buy-and-sell mini site with plans to add a dashboard. Users can browse items and shop as part of this growing project.</p>
-            <a href="https://olcha-uz-mini-website-8rrg7bstd-sayfulloh77s-projects.vercel.app/" target="_blank" rel="noreferrer">Go to my website</a>
+            <p data-i18n="projectOlchaDesc">An online buy-and-sell mini site with plans to add a dashboard. Users can browse items and shop as part of this growing project.</p>
+            <a href="https://olcha-uz-mini-website-8rrg7bstd-sayfulloh77s-projects.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Go to my website</a>
           </article>
         </div>
       </div>
@@ -141,24 +147,24 @@
       <div class="container contact-grid">
         <div>
           <div class="section-header">
-            <span>Contact</span>
-            <h2>Let’s build something together</h2>
+            <span data-i18n="contactLabel">Contact</span>
+            <h2 data-i18n="contactHeading">Let’s build something together</h2>
           </div>
-          <p>
+          <p data-i18n="contactNote">
             I am available for new projects and collaborations. Reach out through GitHub or email for the fastest response.
           </p>
         </div>
         <div class="contact-card">
           <div class="contact-item">
-            <strong>GitHub</strong>
-            <a href="https://github.com/sayfulloh77" target="_blank" rel="noreferrer">github.com/sayfulloh77</a>
+            <strong data-i18n="contactGitHub">GitHub</strong>
+            <a href="https://github.com/sayfulloh77" target="_blank" rel="noopener noreferrer">github.com/sayfulloh77</a>
           </div>
           <div class="contact-item">
-            <strong>Email</strong>
+            <strong data-i18n="contactEmail">Email</strong>
             <a href="mailto:sayfullohabduvohidov713@gmail.com">sayfullohabduvohidov713@gmail.com</a>
           </div>
           <div class="contact-item">
-            <strong>Phone</strong>
+            <strong data-i18n="contactPhone">Phone</strong>
             <span>+998 94 008 32 13</span>
           </div>
         </div>
@@ -167,7 +173,171 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">© 2026 Sayfulloh. Crafted with TypeScript, React, and Sass.</div>
+    <div class="container" data-i18n="footerText">© 2026 Sayfulloh. Crafted with TypeScript, React, and Sass.</div>
   </footer>
+
+  <script>
+    const translations = {
+      en: {
+        navHome: 'Home',
+        navAbout: 'About Me',
+        navProjects: 'Projects',
+        navContact: 'Contact',
+        eyebrow: 'Frontend Developer & Learner',
+        heroHeading: 'Hi, I’m <span>Sayfulloh</span>',
+        heroDescription: 'I build smooth, polished web experiences with TypeScript, React, Sass, and modern frontend tools. I do not just follow instructions — I ask how to do it and why to do it.',
+        heroProjects: 'Explore Projects',
+        heroContact: 'Contact Me',
+        heroCardTitle: 'Portfolio Highlights',
+        heroHighlight1: 'TypeScript + React',
+        heroHighlight2: 'Sass & Responsive Design',
+        heroHighlight3: 'Self-study with senior guidance',
+        heroHighlight4: 'Strong project mindset',
+        aboutLabel: 'About Me',
+        aboutHeading: 'Developer story and skills',
+        coreSkills: 'Core Skills',
+        skill1: 'TypeScript',
+        skill2: 'React',
+        skill3: 'Sass',
+        skill4: 'HTML & CSS',
+        skill5: 'JavaScript',
+        skill6: 'Responsive Layout',
+        skill7: 'Design Thinking',
+        profileNote: 'Self-taught developer with guidance from my brother and senior web developers. I keep learning, building, and delivering polished projects.',
+        aboutPara1: 'I started my journey in 2023–2024 with PDP training, then continued learning by myself with my brother and a senior web developer mentor. They gave me the roadmap, and I applied it by building real projects and practicing every day.',
+        aboutPara2: 'Today I know TypeScript, React, Sass, HTML, CSS, and JavaScript. I am learning all the tools needed to build modern frontend apps, and I focus on why a solution works, not just how to write it.',
+        aboutPara3: 'I have completed many projects, improved my design sense, and learned to build reliable, responsive websites with a strong mindset. I do a lot of work, I keep growing, and I build every project with care.',
+        workLabel: 'My Work',
+        workHeading: 'Live websites I built',
+        projectFamTreeDesc: 'A big family-tree project where users can build and explore their own family structure directly from the frontend website.',
+        projectElectricalDesc: 'Fully built landing page for electrical services with clear access to electricians, wiring help, and service details.',
+        projectChoreDesc: 'My first website project, created while learning promises and key async concepts.',
+        projectAeroDesc: 'Built with a ready API to learn how data fetching works and how to connect frontend components to external services.',
+        projectOlchaDesc: 'An online buy-and-sell mini site with plans to add a dashboard. Users can browse items and shop as part of this growing project.',
+        projectLink: 'Go to my website',
+        contactLabel: 'Contact',
+        contactHeading: 'Let’s build something together',
+        contactNote: 'I am available for new projects and collaborations. Reach out through GitHub or email for the fastest response.',
+        contactGitHub: 'GitHub',
+        contactEmail: 'Email',
+        contactPhone: 'Phone',
+        footerText: '© 2026 Sayfulloh. Crafted with TypeScript, React, and Sass.',
+        helpAero: 'If Aero Flux shows an error on your phone, please try again later or contact me for the latest mobile link.'
+      },
+      uz: {
+        navHome: 'Bosh sahifa',
+        navAbout: 'Mening haqimda',
+        navProjects: 'Loyihalar',
+        navContact: 'Bogʻlanish',
+        eyebrow: 'Frontend ishlab chiquvchi va oʻrganuvchi',
+        heroHeading: 'Salom, men <span>Sayfulloh</span>',
+        heroDescription: 'Men TypeScript, React, Sass va zamonaviy frontend vositalar bilan silliq, polirovka qilingan veb-ilova tuzaman. Men faqat ko‘rsatmalarga rioya qilmayman — qanday va nima uchun qilishni ham so‘rayman.',
+        heroProjects: 'Loyihalarni ko‘rib chiqing',
+        heroContact: 'Men bilan bogʻlaning',
+        heroCardTitle: 'Portfolio yutuqlari',
+        heroHighlight1: 'TypeScript + React',
+        heroHighlight2: 'Sass va responsiv dizayn',
+        heroHighlight3: 'Oʻz-oʻzini oʻrganish va mentor yordami',
+        heroHighlight4: 'Kuchli loyiha fikri',
+        aboutLabel: 'Mening haqimda',
+        aboutHeading: 'Dasturchi hikoyasi va koʻnikmalari',
+        coreSkills: 'Asosiy koʻnikmalar',
+        skill1: 'TypeScript',
+        skill2: 'React',
+        skill3: 'Sass',
+        skill4: 'HTML & CSS',
+        skill5: 'JavaScript',
+        skill6: 'Responsiv tartib',
+        skill7: 'Dizayn fikrlashi',
+        profileNote: 'Oʻzini oʻzi oʻrgangan dasturchi, ukam va katta web dasturchi rahbarligida. Men doimo oʻrganaman, quraman va sifatli loyihalar yetkazib beraman.',
+        aboutPara1: '2023–2024 yillarda PDP treningi bilan safarimni boshladim, keyin katta web dasturchi mentor bilan mustaqil ravishda davom ettirdim. Ular menga yoʻnalish berdilar va men haqiqiy loyihalarni qurish va har kuni amaliyot qilish orqali qoʻlladim.',
+        aboutPara2: 'Hozir men TypeScript, React, Sass, HTML, CSS va JavaScript ni bilaman. Men zamonaviy frontend ilovalar yaratish uchun kerakli barcha vositalarni oʻrganayapman va yechim nima uchun ishlashini tushunishga eʼtibor qarataman.',
+        aboutPara3: 'Koʻplab loyihalarni tugatdim, dizayn hissimni yaxshiladim va ishonchli, responsiv saytlar qurishni oʻrgandim. Men koʻp ishlayman, oʻsishni davom ettiraman va har bir loyihani ehtiyotkorlik bilan yarataman.',
+        workLabel: 'Mening ishlashlarim',
+        workHeading: 'Men yaratgan jonli saytlar',
+        projectFamTreeDesc: 'Foydalanuvchilar o‘z oilaviy tuzilmasini to‘g‘ridan-to‘g‘ri frontend saytida yaratishi va o‘rganishi mumkin bo‘lgan katta oila daraxti loyihasi.',
+        projectElectricalDesc: 'Elektrik xizmatlari uchun to‘liq yaratilgan landing sahifa, elektrchilar, simlash yordam va xizmat tafsilotlariga ochiq kirish bilan.',
+        projectChoreDesc: 'Vazifalar chaini — mening birinchi sayt loyiham, va’dolar va asinxron tushunchalarni o‘rganish davrida yaratilgan.',
+        projectAeroDesc: 'Tayyor API bilan qurilgan, maʼlumot olish qanday ishlashini va frontend komponentlarini tashqi xizmatlarga qanday ulashni o‘rganish uchun.',
+        projectOlchaDesc: 'Dashboard qo‘shish rejasi bilan onlayn sotib olish-sotish mini sayti. Foydalanuvchilar narsalarni ko‘rib chiqishi va xarid qilishi mumkin.',
+        projectLink: 'Saytimga o‘ting',
+        contactLabel: 'Bogʻlanish',
+        contactHeading: 'Birga nimadir quralaylik',
+        contactNote: 'Men yangi loyihalar va hamkorliklar uchun mavjudman. Eng tezkor javob uchun GitHub yoki elektron pochta orqali murojaat qiling.',
+        contactGitHub: 'GitHub',
+        contactEmail: 'Email',
+        contactPhone: 'Telefon',
+        footerText: '© 2026 Sayfulloh. TypeScript, React va Sass bilan ishlab chiqilgan.',
+        helpAero: 'Aero Flux telefonda xato bersa, keyinroq qayta urinib ko‘ring yoki eng so‘nggi mobil havola uchun menga murojaat qiling.'
+      },
+      ru: {
+        navHome: 'Главная',
+        navAbout: 'Обо мне',
+        navProjects: 'Проекты',
+        navContact: 'Контакты',
+        eyebrow: 'Frontend разработчик и ученик',
+        heroHeading: 'Привет, я <span>Sayfulloh</span>',
+        heroDescription: 'Я создаю плавные, аккуратные веб-интерфейсы с TypeScript, React, Sass и современными frontend-инструментами. Я не только выполняю инструкции — я спрашиваю, как и почему это делается.',
+        heroProjects: 'Просмотреть проекты',
+        heroContact: 'Связаться со мной',
+        heroCardTitle: 'Портфолио',
+        heroHighlight1: 'TypeScript + React',
+        heroHighlight2: 'Sass и адаптивный дизайн',
+        heroHighlight3: 'Самообучение с поддержкой наставников',
+        heroHighlight4: 'Сильный проектный подход',
+        aboutLabel: 'Обо мне',
+        aboutHeading: 'История разработчика и навыки',
+        coreSkills: 'Ключевые навыки',
+        skill1: 'TypeScript',
+        skill2: 'React',
+        skill3: 'Sass',
+        skill4: 'HTML & CSS',
+        skill5: 'JavaScript',
+        skill6: 'Адаптивная вёрстка',
+        skill7: 'Дизайн-мышление',
+        profileNote: 'Самостоятельный разработчик с поддержкой брата и старших веб-разработчиков. Я продолжаю учиться, создавать и доставлять качественные проекты.',
+        aboutPara1: 'Я начал путь в 2023–2024 годах с PDP-тренинга, затем продолжил самостоятельно учиться с братом и ментором — старшим веб-разработчиком. Они дали мне дорожную карту, и я применял её, создавая реальные проекты и практикуясь каждый день.',
+        aboutPara2: 'Сейчас я знаю TypeScript, React, Sass, HTML, CSS и JavaScript. Я изучаю все инструменты, необходимые для создания современных frontend-приложений, и сосредоточен на том, почему решение работает, а не только как его написать.',
+        aboutPara3: 'Я завершил много проектов, улучшил чувство дизайна и научился создавать надёжные, адаптивные сайты с сильным мышлением. Я много работаю, продолжаю расти и создаю каждый проект с заботой.',
+        workLabel: 'Мои работы',
+        workHeading: 'Живые сайты, которые я создал',
+        projectFamTreeDesc: 'Большой проект семейного древа, где пользователи могут строить и изучать собственную структуру семьи прямо на сайте.',
+        projectElectricalDesc: 'Полностью созданная лендинг-страница для электрических услуг с понятным доступом к электрикам, помощи по проводке и описанием услуг.',
+        projectChoreDesc: 'Мой первый сайт-проект, созданный во время изучения промисов и ключевых асинхронных концепций.',
+        projectAeroDesc: 'Создан с готовым API, чтобы изучить, как работает получение данных и как связывать frontend-компоненты с внешними сервисами.',
+        projectOlchaDesc: 'Мини-сайт покупки и продажи в интернете с планами добавить панель управления. Пользователи могут просматривать товары и покупать их.',
+        projectLink: 'Перейти на сайт',
+        contactLabel: 'Контакты',
+        contactHeading: 'Давайте создадим что-то вместе',
+        contactNote: 'Я открыт для новых проектов и сотрудничества. Свяжитесь через GitHub или email для быстрого ответа.',
+        contactGitHub: 'GitHub',
+        contactEmail: 'Email',
+        contactPhone: 'Телефон',
+        footerText: '© 2026 Sayfulloh. Создано с TypeScript, React и Sass.',
+        helpAero: 'Если Aero Flux выдает ошибку на телефоне, попробуйте позже или спросите меня о последней мобильной ссылке.'
+      }
+    };
+    const langButtons = document.querySelectorAll('.lang-btn');
+    const translatable = document.querySelectorAll('[data-i18n]');
+    const updateLanguage = (lang) => {
+      document.documentElement.lang = lang;
+      langButtons.forEach((button) => {
+        button.classList.toggle('active', button.dataset.lang === lang);
+      });
+      translatable.forEach((element) => {
+        const key = element.dataset.i18n;
+        const value = translations[lang][key];
+        if (value !== undefined) {
+          element.innerHTML = value;
+        }
+      });
+      localStorage.setItem('portfolioLang', lang);
+    };
+    langButtons.forEach((button) => {
+      button.addEventListener('click', () => updateLanguage(button.dataset.lang));
+    });
+    const savedLang = localStorage.getItem('portfolioLang') || 'en';
+    updateLanguage(savedLang);
+  </script>
 </body>
 </html>

@@ -45,6 +45,7 @@ img {
  letter-spacing: -0.04em;
  color: #f8fafc;
  text-decoration: none;
+ margin-right: 100px;
 }
 .main-nav {
  display: flex;
@@ -58,6 +59,25 @@ img {
 }
 .main-nav a:hover {
  color: #8b5cf6;
+}
+.language-switcher {
+ display: flex;
+ gap: 0.5rem;
+ margin-left: auto;
+}
+.lang-btn {
+ background: rgba(255, 255, 255, 0.08);
+ border: 1px solid rgba(148, 163, 184, 0.18);
+ color: #e2e8f0;
+ border-radius: 999px;
+ padding: 0.55rem 0.9rem;
+ cursor: pointer;
+ transition: background 0.2s ease, color 0.2s ease;
+}
+.lang-btn:hover,
+.lang-btn.active {
+ background: #8b5cf6;
+ color: #fff;
 }
 .section {
  padding: 5rem 0;
@@ -243,6 +263,11 @@ img {
 .project-card p {
  margin: 0 0 1.2rem;
  color: #cbd5e1;
+}
+.project-note {
+ margin: 0.75rem 0 0;
+ color: #94a3b8;
+ font-size: 0.95rem;
 }
 .project-card a {
  color: #8b5cf6;
