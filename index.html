@@ -10,7 +10,12 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="#home">Sayfulloh</a>
-      <nav class="main-nav">
+      <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="main-nav">
         <a href="#home" data-i18n="navHome">Home</a>
         <a href="#about" data-i18n="navAbout">About Me</a>
         <a href="#projects" data-i18n="navProjects">Projects</a>
@@ -363,6 +368,20 @@
     });
     const savedLang = localStorage.getItem('portfolioLang') || 'en';
     updateLanguage(savedLang);
+
+    const navToggle = document.querySelector('.nav-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    const setNav = (open) => {
+      mainNav.classList.toggle('open', open);
+      navToggle.classList.toggle('open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+    };
+    navToggle.addEventListener('click', () => {
+      setNav(!mainNav.classList.contains('open'));
+    });
+    mainNav.addEventListener('click', (event) => {
+      if (event.target.tagName === 'A') setNav(false);
+    });
   </script>
 </body>
 </html>
