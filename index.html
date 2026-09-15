@@ -31,7 +31,7 @@
           <p class="eyebrow" data-i18n="eyebrow">Frontend Developer & Learner</p>
           <h1 data-i18n="heroHeading">Hi, I’m <span>Sayfulloh</span></h1>
           <p data-i18n="heroDescription">
-            I build smooth, polished web experiences with TypeScript, React, Sass, and modern frontend tools.
+            I build smooth, polished web experiences with TypeScript, Vue, React, Sass, and modern frontend tools.
             I do not just follow instructions — I ask how to do it and why to do it.
           </p>
           <div class="hero-actions">
@@ -44,9 +44,10 @@
             <p class="hero-card-title" data-i18n="heroCardTitle">Portfolio Highlights</p>
             <ul>
               <li data-i18n="heroHighlight1">TypeScript + React</li>
-              <li data-i18n="heroHighlight2">Sass & Responsive Design</li>
-              <li data-i18n="heroHighlight3">Self-study with senior guidance</li>
-              <li data-i18n="heroHighlight4">Strong project mindset</li>
+              <li data-i18n="heroHighlight2">Vue + Pinia</li>
+              <li data-i18n="heroHighlight3">Sass & Responsive Design</li>
+              <li data-i18n="heroHighlight4">Self-study with senior guidance</li>
+              <li data-i18n="heroHighlight5">Strong project mindset</li>
             </ul>
           </div>
         </div>
@@ -67,12 +68,29 @@
                 <span data-i18n="skill1">TypeScript</span>
                 <span data-i18n="skill2">React</span>
                 <span data-i18n="skill3">Sass</span>
-                <span data-i18n="skill4">HTML & CSS</span>
-                <span data-i18n="skill5">JavaScript</span>
-                <span data-i18n="skill6">Responsive Layout</span>
-                <span data-i18n="skill7">Design Thinking</span>
+                <span data-i18n="skill4">Vue</span>
+                <span data-i18n="skill5">HTML & CSS</span>
+                <span data-i18n="skill6">JavaScript</span>
+                <span data-i18n="skill7">Responsive Layout</span>
+                <span data-i18n="skill8">Design Thinking</span>
               </div>
             </div>
+          </div>
+
+          <div class="about-copy">
+            <p data-i18n="aboutPara1">
+              I started my journey in 2023–2024 with PDP training, then continued learning by myself with my brother and a senior web developer mentor.
+              They gave me the roadmap, and I applied it by building real projects and practicing every day.
+            </p>
+            <p data-i18n="aboutPara2">
+              Today I know TypeScript, React, Next, Vue, Pinia, Sass, HTML, CSS, and JavaScript. I am learning all the tools needed to build modern frontend apps, and I focus on why a solution works, not just how to write it.
+            </p>
+            <p data-i18n="aboutPara3">
+              I have completed many projects, improved my design sense, and learned to build reliable, responsive websites with a strong mindset. I do a lot of work, I keep growing, and I build every project with care.
+            </p>
+          </div>
+
+          <div class="card">
             <div class="profile-photo-card">
               <img src="images/photo_2026-05-02_14-27-24.jpg" alt="Sayfulloh" class="profile-photo" />
               <p data-i18n="profileNote">
@@ -80,18 +98,12 @@
                 I keep learning, building, and delivering polished projects.
               </p>
             </div>
+
+          <div class="about-excpirience">
+            <p data-i18n="aboutExcpirience">
+              Over the past three months at Ishonch, I gained valuable real-world experience working as part of a professional development team consisting of frontend and backend developers, DevOps engineers, and cybersecurity specialists. This experience taught me how important effective communication between frontend and backend developers is, as well as the importance of understanding how the backend works and how frontend and backend services interact. As a team, we started developing a food delivery application, where I worked with Vue.js, Pinia, and TanStack Query. Through this project, I gained practical experience with application architecture, REST APIs, backend communication, data fetching, and caching. During the following two months, I worked with production projects at Ishonch, where I explored different existing applications and contributed changes and improvements. I worked with both Vue Options API and Composition API, gaining experience with both modern and legacy Vue approaches. I also worked with Pinia, Quasar, UnoCSS, and various auto-import and auto-registration tools. In another project, I worked with an older Vue stack using Options API, Vuex, and Vuetify. Overall, this experience gave me a much deeper understanding of real-world frontend development, team collaboration, existing codebases, and communication between different parts of a software system.
+            </p>
           </div>
-          <div class="about-copy">
-            <p data-i18n="aboutPara1">
-              I started my journey in 2023–2024 with PDP training, then continued learning by myself with my brother and a senior web developer mentor.
-              They gave me the roadmap, and I applied it by building real projects and practicing every day.
-            </p>
-            <p data-i18n="aboutPara2">
-              Today I know TypeScript, React, Sass, HTML, CSS, and JavaScript. I am learning all the tools needed to build modern frontend apps, and I focus on why a solution works, not just how to write it.
-            </p>
-            <p data-i18n="aboutPara3">
-              I have completed many projects, improved my design sense, and learned to build reliable, responsive websites with a strong mindset. I do a lot of work, I keep growing, and I build every project with care.
-            </p>
           </div>
         </div>
       </div>
@@ -109,6 +121,13 @@
             <h3>FamTree</h3>
             <p data-i18n="projectFamTreeDesc">A big family-tree project where users can build and explore their own family structure directly from the frontend website.</p>
             <a href="https://www.famtree.uz/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Go to my website</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb project-thumb-6"><span>Food Delivery</span></div>
+            <h3>Food Delivery</h3>
+            <p data-i18n="projectFoodDesc"></p>
+            <a href="https://food-delivery-kruq.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Go to my website</a>
           </article>
 
           <article class="project-card">
@@ -172,9 +191,6 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container" data-i18n="footerText">© 2026 Sayfulloh. Crafted with TypeScript, React, and Sass.</div>
-  </footer>
 
   <script>
     const translations = {
@@ -190,26 +206,30 @@
         heroContact: 'Contact Me',
         heroCardTitle: 'Portfolio Highlights',
         heroHighlight1: 'TypeScript + React',
-        heroHighlight2: 'Sass & Responsive Design',
-        heroHighlight3: 'Self-study with senior guidance',
-        heroHighlight4: 'Strong project mindset',
+        heroHighlight2: 'Vue + Pinia',
+        heroHighlight3: 'Sass & Responsive Design',
+        heroHighlight4: 'Self-study with senior guidance',
+        heroHighlight5: 'Strong project mindset',
         aboutLabel: 'About Me',
         aboutHeading: 'Developer story and skills',
         coreSkills: 'Core Skills',
         skill1: 'TypeScript',
         skill2: 'React',
         skill3: 'Sass',
-        skill4: 'HTML & CSS',
-        skill5: 'JavaScript',
-        skill6: 'Responsive Layout',
-        skill7: 'Design Thinking',
+        skill4: 'Vue',
+        skill5: 'HTML & CSS',
+        skill6: 'JavaScript',
+        skill7: 'Responsive Layout',
+        skill8: 'Design Thinking',
         profileNote: 'Self-taught developer with guidance from my brother and senior web developers. I keep learning, building, and delivering polished projects.',
         aboutPara1: 'I started my journey in 2023–2024 with PDP training, then continued learning by myself with my brother and a senior web developer mentor. They gave me the roadmap, and I applied it by building real projects and practicing every day.',
-        aboutPara2: 'Today I know TypeScript, React, Sass, HTML, CSS, and JavaScript. I am learning all the tools needed to build modern frontend apps, and I focus on why a solution works, not just how to write it.',
+        aboutPara2: 'Today I know TypeScript, React, Vue, Pinia, Sass, HTML, CSS, and JavaScript. I am learning all the tools needed to build modern frontend apps, and I focus on why a solution works, not just how to write it.',
         aboutPara3: 'I have completed many projects, improved my design sense, and learned to build reliable, responsive websites with a strong mindset. I do a lot of work, I keep growing, and I build every project with care.',
+        aboutExcpirience: 'Over the past three months at Ishonch, I gained valuable real-world experience working as part of a professional development team consisting of frontend and backend developers, DevOps engineers, and cybersecurity specialists. This experience taught me how important effective communication between frontend and backend developers is, as well as the importance of understanding how the backend works and how frontend and backend services interact. As a team, we started developing a food delivery application, where I worked with Vue.js, Pinia, and TanStack Query. Through this project, I gained practical experience with application architecture, REST APIs, backend communication, data fetching, and caching. During the following two months, I worked with production projects at Ishonch, where I explored different existing applications and contributed changes and improvements. I worked with both Vue Options API and Composition API, gaining experience with both modern and legacy Vue approaches. I also worked with Pinia, Quasar, UnoCSS, and various auto-import and auto-registration tools. In another project, I worked with an older Vue stack using Options API, Vuex, and Vuetify. Overall, this experience gave me a much deeper understanding of real-world frontend development, team collaboration, existing codebases, and communication between different parts of a software system.',
         workLabel: 'My Work',
         workHeading: 'Live websites I built',
-        projectFamTreeDesc: 'A big family-tree project where users can build and explore their own family structure directly from the frontend website.',
+        projectFamTreeDesc: 'A big family-tree project where users can build and explore their own family structure directly from the frontend website. The project is designed to help families organize their relatives and relationships between different generations in a clear and visual way. Users can create their family history, add family members, and explore connections between relatives through an interactive family tree. ',
+        projectFoodDesc: 'A full-stack food delivery application built during my internship at Ishonch, where users can browse restaurants, order food, track orders, receive notifications, and manage their delivery experience. Built with Vue.js, Pinia, REST APIs, TanStack Query, and backend integration, with a strong focus on data fetching, caching, state management, and communication between frontend and backend services.',
         projectElectricalDesc: 'Fully built landing page for electrical services with clear access to electricians, wiring help, and service details.',
         projectChoreDesc: 'My first website project, created while learning promises and key async concepts.',
         projectAeroDesc: 'Built with a ready API to learn how data fetching works and how to connect frontend components to external services.',
@@ -221,7 +241,6 @@
         contactGitHub: 'GitHub',
         contactEmail: 'Email',
         contactPhone: 'Phone',
-        footerText: '© 2026 Sayfulloh. Crafted with TypeScript, React, and Sass.',
         helpAero: 'If Aero Flux shows an error on your phone, please try again later or contact me for the latest mobile link.'
       },
       uz: {
@@ -236,26 +255,30 @@
         heroContact: 'Men bilan bogʻlaning',
         heroCardTitle: 'Portfolio yutuqlari',
         heroHighlight1: 'TypeScript + React',
-        heroHighlight2: 'Sass va responsiv dizayn',
-        heroHighlight3: 'Oʻz-oʻzini oʻrganish va mentor yordami',
-        heroHighlight4: 'Kuchli loyiha fikri',
+        heroHighlight2: 'Vue + Pinia',
+        heroHighlight3: 'Sass va responsiv dizayn',
+        heroHighlight4: 'Oʻz-oʻzini oʻrganish va mentor yordami',
+        heroHighlight5: 'Kuchli loyiha fikri',
         aboutLabel: 'Mening haqimda',
         aboutHeading: 'Dasturchi hikoyasi va koʻnikmalari',
         coreSkills: 'Asosiy koʻnikmalar',
         skill1: 'TypeScript',
         skill2: 'React',
         skill3: 'Sass',
-        skill4: 'HTML & CSS',
-        skill5: 'JavaScript',
-        skill6: 'Responsiv tartib',
-        skill7: 'Dizayn fikrlashi',
+        skill4: 'Vue',
+        skill5: 'HTML & CSS',
+        skill6: 'JavaScript',
+        skill7: 'Responsiv tartib',
+        skill8: 'Dizayn fikrlashi',
         profileNote: 'Oʻzini oʻzi oʻrgangan dasturchi, ukam va katta web dasturchi rahbarligida. Men doimo oʻrganaman, quraman va sifatli loyihalar yetkazib beraman.',
         aboutPara1: '2023–2024 yillarda PDP treningi bilan safarimni boshladim, keyin katta web dasturchi mentor bilan mustaqil ravishda davom ettirdim. Ular menga yoʻnalish berdilar va men haqiqiy loyihalarni qurish va har kuni amaliyot qilish orqali qoʻlladim.',
-        aboutPara2: 'Hozir men TypeScript, React, Sass, HTML, CSS va JavaScript ni bilaman. Men zamonaviy frontend ilovalar yaratish uchun kerakli barcha vositalarni oʻrganayapman va yechim nima uchun ishlashini tushunishga eʼtibor qarataman.',
+        aboutPara2: 'Hozir men TypeScript, React, Vue, Pinia, Sass, HTML, CSS va JavaScript ni bilaman. Men zamonaviy frontend ilovalar yaratish uchun kerakli barcha vositalarni oʻrganayapman va yechim nima uchun ishlashini tushunishga eʼtibor qarataman.',
         aboutPara3: 'Koʻplab loyihalarni tugatdim, dizayn hissimni yaxshiladim va ishonchli, responsiv saytlar qurishni oʻrgandim. Men koʻp ishlayman, oʻsishni davom ettiraman va har bir loyihani ehtiyotkorlik bilan yarataman.',
+        aboutExcpirience: 'Ishonch kompaniyasida o‘tgan uch oy davomida professional development jamoasida ishlab, juda ko‘p muhim real-world tajribaga ega bo‘ldim. Jamoamizda frontend va backend dasturchilar, DevOps muhandislari hamda kiberxavfsizlik mutaxassislari faoliyat yuritardi. Bu jarayonda frontend va backend dasturchilar o‘rtasidagi to‘g‘ri muloqot, frontend dasturchi uchun backend qanday ishlashini va backend bilan qanday integratsiya qilinishini tushunish qanchalik muhimligini angladim. Jamoa sifatida Food Delivery ilovasini ishlab chiqishni boshladik. Ushbu loyiha davomida Vue.js, Pinia va TanStack Query bilan ishladim hamda loyiha arxitekturasi, REST API, backend bilan aloqa, ma’lumotlarni olish va caching kabi muhim jarayonlarda amaliy tajriba orttirdim. Keyingi ikki oy davomida Ishonch kompaniyasining production loyihalarida ishladim. Turli xil mavjud loyihalarni o‘rganib, ularga o‘zgartirish va yaxshilanishlar kiritdim. Vue Options API va Composition API bilan ishlash orqali Vue’ning ham zamonaviy, ham eski yondashuvlarida tajriba orttirdim. Shuningdek, Pinia, Quasar, UnoCSS hamda auto-import va auto-registration imkoniyatlarini beruvchi turli pluginlar bilan ishladim. Boshqa bir loyihada esa nisbatan eski Vue stack — Options API, Vuex va Vuetify bilan ishladim. Umuman olganda, ushbu uch oylik tajriba menga real loyihalar, mavjud codebase bilan ishlash, jamoaviy hamkorlik, frontend-backend integratsiyasi va professional development jarayoni haqida juda ko‘p yangi bilim va tajriba berdi.',
         workLabel: 'Mening ishlashlarim',
         workHeading: 'Men yaratgan jonli saytlar',
-        projectFamTreeDesc: 'Foydalanuvchilar o‘z oilaviy tuzilmasini to‘g‘ridan-to‘g‘ri frontend saytida yaratishi va o‘rganishi mumkin bo‘lgan katta oila daraxti loyihasi.',
+        projectFamTreeDesc: 'Foydalanuvchilar o‘z oilaviy tuzilmasini to‘g‘ridan-to‘g‘ri frontend saytida yaratishi va o‘rganishi mumkin bo‘lgan katta oila daraxti loyihasi. Loyiha oila a’zolari, qarindoshlik aloqalari va avlodlar o‘rtasidagi bog‘lanishlarni tartibli ko‘rinishda yaratish va boshqarish uchun mo‘ljallangan. Foydalanuvchilar o‘z oilasining tarixini shakllantirish, qarindoshlarini qo‘shish va oilaviy daraxt orqali turli avlodlar o‘rtasidagi munosabatlarni ko‘rishlari mumkin.',
+        projectFoodDesc: 'Ishonch kompaniyasidagi stajirovkam davomida ishlab chiqilgan to‘liq funksional food delivery ilovasi. Foydalanuvchilar restoranlarni ko‘rish, buyurtma berish, buyurtma holatini kuzatish, bildirishnomalar olish va yetkazib berish jarayonini boshqarishlari mumkin. Loyiha Vue.js, Pinia, REST API va TanStack Query yordamida yaratilgan bo‘lib, ma’lumotlarni olish va kesh qilish, state boshqaruvi hamda frontend va backend servislar o‘rtasidagi aloqaga katta e’tibor qaratilgan.',
         projectElectricalDesc: 'Elektrik xizmatlari uchun to‘liq yaratilgan landing sahifa, elektrchilar, simlash yordam va xizmat tafsilotlariga ochiq kirish bilan.',
         projectChoreDesc: 'Vazifalar chaini — mening birinchi sayt loyiham, va’dolar va asinxron tushunchalarni o‘rganish davrida yaratilgan.',
         projectAeroDesc: 'Tayyor API bilan qurilgan, maʼlumot olish qanday ishlashini va frontend komponentlarini tashqi xizmatlarga qanday ulashni o‘rganish uchun.',
@@ -267,7 +290,6 @@
         contactGitHub: 'GitHub',
         contactEmail: 'Email',
         contactPhone: 'Telefon',
-        footerText: '© 2026 Sayfulloh. TypeScript, React va Sass bilan ishlab chiqilgan.',
         helpAero: 'Aero Flux telefonda xato bersa, keyinroq qayta urinib ko‘ring yoki eng so‘nggi mobil havola uchun menga murojaat qiling.'
       },
       ru: {
@@ -282,26 +304,30 @@
         heroContact: 'Связаться со мной',
         heroCardTitle: 'Портфолио',
         heroHighlight1: 'TypeScript + React',
-        heroHighlight2: 'Sass и адаптивный дизайн',
-        heroHighlight3: 'Самообучение с поддержкой наставников',
-        heroHighlight4: 'Сильный проектный подход',
+        heroHighlight2: 'Vue + Pinia',
+        heroHighlight3: 'Sass и адаптивный дизайн',
+        heroHighlight4: 'Самообучение с поддержкой наставников',
+        heroHighlight5: 'Сильный проектный подход',
         aboutLabel: 'Обо мне',
         aboutHeading: 'История разработчика и навыки',
         coreSkills: 'Ключевые навыки',
         skill1: 'TypeScript',
         skill2: 'React',
         skill3: 'Sass',
-        skill4: 'HTML & CSS',
-        skill5: 'JavaScript',
-        skill6: 'Адаптивная вёрстка',
-        skill7: 'Дизайн-мышление',
+        skill4: 'Vue',
+        skill5: 'HTML & CSS',
+        skill6: 'JavaScript',
+        skill7: 'Адаптивная вёрстка',
+        skill8: 'Дизайн-мышление',
         profileNote: 'Самостоятельный разработчик с поддержкой брата и старших веб-разработчиков. Я продолжаю учиться, создавать и доставлять качественные проекты.',
         aboutPara1: 'Я начал путь в 2023–2024 годах с PDP-тренинга, затем продолжил самостоятельно учиться с братом и ментором — старшим веб-разработчиком. Они дали мне дорожную карту, и я применял её, создавая реальные проекты и практикуясь каждый день.',
-        aboutPara2: 'Сейчас я знаю TypeScript, React, Sass, HTML, CSS и JavaScript. Я изучаю все инструменты, необходимые для создания современных frontend-приложений, и сосредоточен на том, почему решение работает, а не только как его написать.',
+        aboutPara2: 'Сейчас я знаю TypeScript, React, Vue, Pinia, Sass, HTML, CSS и JavaScript. Я изучаю все инструменты, необходимые для создания современных frontend-приложений, и сосредоточен на том, почему решение работает, а не только как его написать.',
         aboutPara3: 'Я завершил много проектов, улучшил чувство дизайна и научился создавать надёжные, адаптивные сайты с сильным мышлением. Я много работаю, продолжаю расти и создаю каждый проект с заботой.',
+        aboutExcpirience: 'За последние три месяца работы в компании Ishonch я получил много важного практического опыта, работая в профессиональной команде разработчиков, в которую входили frontend- и backend-разработчики, DevOps-инженеры и специалисты по кибербезопасности. Этот опыт помог мне понять, насколько важно эффективное взаимодействие между frontend и backend-разработчиками, а также насколько важно frontend-разработчику понимать принцип работы backend и взаимодействие между различными частями системы. В составе команды мы начали разрабатывать приложение для доставки еды. В этом проекте я работал с Vue.js, Pinia и TanStack Query, а также получил практический опыт в построении архитектуры приложения, работе с REST API, взаимодействии с backend, получении данных и их кэшировании. В течение следующих двух месяцев я работал с production-проектами компании Ishonch, изучал различные существующие проекты и вносил в них изменения и улучшения. Я работал как с Vue Options API, так и с Composition API, поэтому получил опыт работы как с современным, так и с более старым подходом во Vue. Также использовал Pinia, Quasar, UnoCSS и различные плагины для автоматического импорта и регистрации компонентов. В одном из других проектов я работал с относительно старым Vue-стеком, используя Options API, Vuex и Vuetify. В целом этот опыт значительно расширил моё понимание реальной frontend-разработки, работы с существующим codebase, командного взаимодействия и интеграции frontend с backend.',
         workLabel: 'Мои работы',
         workHeading: 'Живые сайты, которые я создал',
-        projectFamTreeDesc: 'Большой проект семейного древа, где пользователи могут строить и изучать собственную структуру семьи прямо на сайте.',
+        projectFamTreeDesc: 'Большой проект семейного древа, где пользователи могут строить и изучать собственную структуру семьи прямо на сайте. Проект предназначен для создания и управления семейными связями, родственниками и отношениями между разными поколениями в удобном и наглядном формате. Пользователи могут формировать историю своей семьи, добавлять родственников и просматривать связи между членами семьи и поколениями через семейное древо.',
+        projectFoodDesc: 'Полноценное приложение для доставки еды, разработанное во время моей стажировки в компании Ishonch. Пользователи могут просматривать рестораны, оформлять заказы, отслеживать их статус, получать уведомления и управлять процессом доставки. Проект создан с использованием Vue.js, Pinia, REST API и TanStack Query, с акцентом на получение и кэширование данных, управление состоянием и взаимодействие между frontend и backend-сервисами.',
         projectElectricalDesc: 'Полностью созданная лендинг-страница для электрических услуг с понятным доступом к электрикам, помощи по проводке и описанием услуг.',
         projectChoreDesc: 'Мой первый сайт-проект, созданный во время изучения промисов и ключевых асинхронных концепций.',
         projectAeroDesc: 'Создан с готовым API, чтобы изучить, как работает получение данных и как связывать frontend-компоненты с внешними сервисами.',
@@ -313,7 +339,6 @@
         contactGitHub: 'GitHub',
         contactEmail: 'Email',
         contactPhone: 'Телефон',
-        footerText: '© 2026 Sayfulloh. Создано с TypeScript, React и Sass.',
         helpAero: 'Если Aero Flux выдает ошибку на телефоне, попробуйте позже или спросите меня о последней мобильной ссылке.'
       }
     };
